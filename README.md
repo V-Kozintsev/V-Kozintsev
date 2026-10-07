@@ -35,7 +35,7 @@
 
 | Проект | Что реализовано | Посмотреть |
 | :--- | :--- | :--- |
-| **Atmos** · Windows / PWA / mobile | React / TypeScript: прогноз MET Norway, подбор одежды, поиск городов без сети; Electron с обновлением Windows-приложения, проекты Android и iOS на Capacitor | [Сайт](https://v-kozintsev.github.io/atmos-weather/) · [Windows](https://github.com/V-Kozintsev/atmos-weather/releases/latest) · [Код](https://github.com/V-Kozintsev/atmos-weather) |
+| **Atmos** · Android / Windows / PWA | React / TypeScript: прогноз MET Norway и подбор одежды; Android-приложение на Capacitor опубликовано в RuStore, Windows-версия на Electron поддерживает обновления | [RuStore](https://www.rustore.ru/catalog/app/ru.puskweb.atmos) · [Сайт](https://v-kozintsev.github.io/atmos-weather/) · [Windows](https://github.com/V-Kozintsev/atmos-weather/releases/latest) · [Код](https://github.com/V-Kozintsev/atmos-weather) |
 | **Тёплый свет** · браузерная игра | TypeScript / SVG / Vite: 26 уровней, русский и английский интерфейс, реле и подземные линии, подсказки, сохранения и звук | [Код и описание](https://github.com/V-Kozintsev/teply-svet) |
 | **Гедонист** · свечи и ароматы | Адаптивный каталог, фильтры, варианты товаров, корзина с сохранением | [Сайт](https://v-kozintsev.github.io/candlegedonist/) · [Код](https://github.com/V-Kozintsev/candlegedonist) |
 | **Пауза** · кофейня | WordPress / Gutenberg: собственная блочная тема, редактируемое меню, журнал и Full Site Editing | [Сайт](https://v-kozintsev.github.io/pause-wordpress/) · [WordPress](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fv-kozintsev.github.io%2Fpause-wordpress%2Fblueprint.json) · [Код](https://github.com/V-Kozintsev/pause-wordpress) |
