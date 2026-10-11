@@ -35,18 +35,20 @@
 
 | Проект | Что реализовано | Посмотреть |
 | :--- | :--- | :--- |
-| **Atmos** · Android / Windows / PWA | React / TypeScript: прогноз MET Norway и подбор одежды; Android-приложение на Capacitor опубликовано в RuStore, Windows-версия на Electron поддерживает обновления | [RuStore](https://www.rustore.ru/catalog/app/ru.puskweb.atmos) · [Сайт](https://v-kozintsev.github.io/atmos-weather/) · [Windows](https://github.com/V-Kozintsev/atmos-weather/releases/latest) · [Код](https://github.com/V-Kozintsev/atmos-weather) |
+| **Atmos** · Android / Windows / PWA | Погода и мужские / женские образы на час или весь день. Android-приложение опубликовано в RuStore; обновление 3.0 на React Native / Expo с виджетом, новой иконкой и увеличением фото — на модерации. Windows — Electron | [RuStore](https://www.rustore.ru/catalog/app/ru.puskweb.atmos) · [Сайт](https://v-kozintsev.github.io/atmos-weather/) · [Windows](https://github.com/V-Kozintsev/atmos-weather/releases/latest) · [Код](https://github.com/V-Kozintsev/atmos-weather) |
 | **Тёплый свет** · браузерная игра | TypeScript / SVG / Vite: 26 уровней, русский и английский интерфейс, реле и подземные линии, подсказки, сохранения и звук | [Код и описание](https://github.com/V-Kozintsev/teply-svet) |
 | **Гедонист** · свечи и ароматы | Адаптивный каталог, фильтры, варианты товаров, корзина с сохранением | [Сайт](https://v-kozintsev.github.io/candlegedonist/) · [Код](https://github.com/V-Kozintsev/candlegedonist) |
 | **Пауза** · кофейня | WordPress / Gutenberg: собственная блочная тема, редактируемое меню, журнал и Full Site Editing | [Сайт](https://v-kozintsev.github.io/pause-wordpress/) · [WordPress](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fv-kozintsev.github.io%2Fpause-wordpress%2Fblueprint.json) · [Код](https://github.com/V-Kozintsev/pause-wordpress) |
 | **Елена Козинцева** · фотограф | Tilda: портфолио с увеличением фото, адаптивное меню, цены и запись | [Сайт](https://puskweb-portfolio.tilda.ws/elena-photographer) · [Проект](https://github.com/V-Kozintsev/kozintsevaelena.ru) |
 
-### Стек для веб-разработки
+### Стек для веба и мобильных приложений
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-18212F?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-18212F?style=flat-square&amp;logo=typescript&amp;logoColor=60A5FA" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-18212F?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/React_Native-18212F?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-18212F?style=flat-square&amp;logo=expo&amp;logoColor=white" alt="Expo">
   <img src="https://img.shields.io/badge/Capacitor-18212F?style=flat-square&amp;logo=capacitor&amp;logoColor=8FD7FF" alt="Capacitor">
   <img src="https://img.shields.io/badge/Vue_3-18212F?style=flat-square&amp;logo=vuedotjs&amp;logoColor=4FC08D" alt="Vue 3">
   <img src="https://img.shields.io/badge/SCSS-18212F?style=flat-square&amp;logo=sass&amp;logoColor=CC6699" alt="SCSS">
@@ -59,6 +61,7 @@
 | :--- | :--- |
 | **Основа frontend** | JavaScript · TypeScript · HTML · CSS / SCSS |
 | **Приложения** | React · Vue 3 · React Router · Redux · Alpine.js · Capacitor |
+| **Мобильные приложения** | React Native · Expo · Android-виджеты · AsyncStorage · геолокация |
 | **Формы и UI** | React Hook Form · Zod · Tailwind CSS · Material UI |
 | **Backend и данные** | PHP · Laravel / Blade · MySQL · Firebase · REST API |
 | **Разработка** | Git · GitHub · Vite · Docker · Figma |
