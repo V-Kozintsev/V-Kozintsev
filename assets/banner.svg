@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
   <title id="t">Виктор Козинцев — Frontend-разработчик и Game Dev</title>
-  <desc id="d">Ночной двор: панельные дома с мерцающими окнами, фонарь и умный экран из игры ERROR: HUMAN. React, Next.js, TypeScript, Laravel, Godot 4.</desc>
+  <desc id="d">Ночной двор: панельные дома с мерцающими окнами, фонарь и умный экран из игры. React, Next.js, TypeScript, Laravel, Godot 4.</desc>
   <style>
   .tw{animation:tw 4s ease-in-out infinite}
   @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}

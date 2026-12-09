@@ -230,7 +230,7 @@ const phrases = [
   const t = typing({ id: 'ty', x: 86, y: 268, size: 19, phrases, cycle: 13.5, charW: 11 });
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Виктор Козинцев — Frontend-разработчик и Game Dev</title>
-  <desc id="d">Ночной двор: панельные дома с мерцающими окнами, фонарь и умный экран из игры ERROR: HUMAN. React, Next.js, TypeScript, Laravel, Godot 4.</desc>
+  <desc id="d">Ночной двор: панельные дома с мерцающими окнами, фонарь и умный экран из игры. React, Next.js, TypeScript, Laravel, Godot 4.</desc>
   <style>${css}</style>
   <defs>${commonDefs}${t.defs}
     <clipPath id="card"><rect width="${W}" height="${H}" rx="22"/></clipPath>
@@ -270,7 +270,7 @@ const phrases = [
   const t = typing({ id: 'tm', x: 70, y: 262, size: 21, phrases: mob, cycle: 13.5, charW: 12.2 });
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Виктор Козинцев — Frontend-разработчик и Game Dev</title>
-  <desc id="d">Ночной двор с мерцающими окнами и умным экраном из игры ERROR: HUMAN.</desc>
+  <desc id="d">Ночной двор с мерцающими окнами и умным экраном из игры.</desc>
   <style>${css}</style>
   <defs>${commonDefs}${t.defs}
     <clipPath id="card"><rect width="${W}" height="${H}" rx="26"/></clipPath>
@@ -344,4 +344,3 @@ const icons = {
 header('h-stack.svg', { title: 'Стек', sub: 'то, чем пользуюсь каждый день', accent: '#7DF9FF', icon: icons.stack });
 header('h-frontend.svg', { title: 'Frontend', sub: 'от макета до продакшена', accent: '#7DF9FF', icon: icons.code });
 header('h-gamedev.svg', { title: 'Gamedev', sub: 'Godot 4 · 3D · Steam', accent: '#FFB547', icon: icons.pad });
-header('h-opensource.svg', { title: 'Open source', sub: 'вклад в чужие проекты', accent: '#A78BFA', icon: icons.branch });

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="t d">
   <title id="t">Виктор Козинцев — Frontend-разработчик и Game Dev</title>
-  <desc id="d">Ночной двор с мерцающими окнами и умным экраном из игры ERROR: HUMAN.</desc>
+  <desc id="d">Ночной двор с мерцающими окнами и умным экраном из игры.</desc>
   <style>
   .tw{animation:tw 4s ease-in-out infinite}
   @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
