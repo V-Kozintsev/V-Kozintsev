@@ -74,5 +74,5 @@
 </picture>
 
 <p align="center">
-  <sub>Обсудить проект или вакансию: <a href="https://t.me/viktorkozintsev">Telegram</a> · <a href="mailto:aurelio3@mail.ru">aurelio3@mail.ru</a></sub>
+  <sub>Для сотрудничества: <a href="mailto:aurelio3@mail.ru">aurelio3@mail.ru</a></sub>
 </p>
