@@ -43,26 +43,7 @@
       <br><b>Погода и что надеть</b> — приложение<br>
       <sub>React Native · Expo · React · TypeScript · Electron</sub><br>
       Прогноз по часам и комплект одежды себе и ребёнку, утренний совет и виджет.<br>
-      <a href="https://www.rustore.ru/catalog/app/ru.puskweb.atmos">RuStore</a> ·
-      <a href="https://v-kozintsev.github.io/atmos-weather/">Сайт</a> ·
-      <a href="https://github.com/V-Kozintsev/atmos-weather">Код</a>
-    </td>
-  </tr>
-</table>
-
-#### Сейчас в работе
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>QR-меню для кондитерской</b><br>
-      <sub><code>Next.js 16</code> <code>React 19</code> <code>Payload CMS 3</code> <code>PostgreSQL</code> <code>Docker</code></sub><br><br>
-      Меню, которое гость открывает по QR-коду, и конструктор в админке: блоки, слайдеры, порядок перетаскиванием.
-    </td>
-    <td width="50%" valign="top">
-      <b>Юридический сервис для призывников · сайт 2.0</b><br>
-      <sub><code>Laravel 13</code> <code>Livewire 4</code> <code>Filament 5</code> <code>Tailwind 4</code> <code>Vite</code> <code>TypeScript</code></sub><br><br>
-      Командная разработка: публичная часть на Blade и Livewire, админка на Filament.
+      <a href="https://www.rustore.ru/catalog/app/ru.puskweb.atmos">RuStore</a>
     </td>
   </tr>
 </table>
