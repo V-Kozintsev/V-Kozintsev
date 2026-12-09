@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-label="Gamedev">
+  <title>Gamedev</title>
+  <style>
+    .run{animation:run 4.5s linear infinite}
+    @keyframes run{0%{transform:translateX(-160px)}100%{transform:translateX(880px)}}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E1426"/><stop offset="1" stop-color="#121A33"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFB547" stop-opacity="0"/><stop offset=".5" stop-color="#FFB547"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect width="880" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="880" height="64" fill="url(#bg)"/>
+    <rect x="0" y="62" width="880" height="2" fill="#1F2945"/>
+    <rect class="run" x="0" y="62" width="160" height="2" fill="url(#beam)"/>
+    <rect x="0" y="0" width="5" height="64" fill="#FFB547" class="pulse"/>
+    <g transform="translate(26 32)"><g fill="none" stroke="#FFB547" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 -9 h22 a10 10 0 0 1 10 10 l2 7 a5 5 0 0 1 -9 4 l-4 -5 h-21 l-4 5 a5 5 0 0 1 -9 -4 l2 -7 a10 10 0 0 1 10 -10z"/>
+      <path d="M10 -3 v8 M6 1 h8"/></g><circle cx="29" cy="-2" r="1.8" fill="#FFB547"/><circle cx="33" cy="3" r="1.8" fill="#FFB547"/></g>
+    <text x="78" y="41" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#F5F1E8">Gamedev</text>
+    <text x="856" y="38" text-anchor="end" font-family="Consolas, 'SF Mono', 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, monospace" font-size="15" fill="#8B93B0">Godot 4 · 3D · Steam</text>
+  </g>
+  <rect x=".5" y=".5" width="879" height="63" rx="14" fill="none" stroke="#26304F"/>
+</svg>
