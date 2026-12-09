@@ -36,7 +36,7 @@
       <br><b>Vera Kustova Fit</b> — сайт фитнес-тренера<br>
       <sub>Next.js 16 · React 19 · Payload CMS 3 · PostgreSQL · Docker</sub><br>
       Программы тренировок, заявки, личный кабинет ученицы с видеокурсом и календарём.<br>
-      <a href="https://kustovaverafit.ru/">Сайт</a> · <sub>код закрыт</sub>
+      <a href="https://kustovaverafit.ru/">Сайт</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.rustore.ru/catalog/app/ru.puskweb.atmos"><img src="assets/img/card-weather.jpg" width="100%" alt="Погода и что надеть — приложение"></a>

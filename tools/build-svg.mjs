@@ -255,7 +255,7 @@ const phrases = [
     <text x="64" y="208" font-family="${SANS}" font-size="28" font-weight="600" fill="${C.text}">Frontend-разработчик <tspan fill="${C.muted}" font-weight="400">·</tspan> <tspan fill="url(#warmText)">Game Dev</tspan></text>
     <text x="64" y="268" font-family="${MONO}" font-size="19" fill="${C.cyan}">›</text>
     ${t.body}
-    ${badgeDot(70, 322, 'открыт к проектам и вакансиям')}
+    ${badgeDot(70, 322, 'открыт к проектам')}
   </g>
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="22" fill="none" stroke="#26304F"/>
 </svg>`;
