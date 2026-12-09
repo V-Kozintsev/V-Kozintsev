@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/V-Kozintsev/V-Kozintsev/main/assets/banner-mobile.svg">
-  <img src="https://raw.githubusercontent.com/V-Kozintsev/V-Kozintsev/main/assets/banner.svg" width="100%" alt="Виктор Козинцев — Frontend-разработчик и Game Dev">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/V-Kozintsev/V-Kozintsev/main/assets/banner-mobile.svg?v=20261209b">
+  <img src="https://raw.githubusercontent.com/V-Kozintsev/V-Kozintsev/main/assets/banner.svg?v=20261209b" width="100%" alt="Виктор Козинцев — Frontend-разработчик и Game Dev">
 </picture>
 
 <p align="center">
